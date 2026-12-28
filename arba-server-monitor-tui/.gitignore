@@ -1,0 +1,3 @@
+/target/
+# 감시할 주소는 이 PC에만 둔다.
+/servers.toml

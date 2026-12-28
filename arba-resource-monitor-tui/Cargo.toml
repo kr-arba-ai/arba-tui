@@ -1,0 +1,23 @@
+[package]
+name = "arba-resource-monitor-tui"
+version = "0.1.0"
+edition = "2024"
+description = "가운데에서 지구본이 도는 터미널 리소스 모니터"
+
+[[bin]]
+name = "arba-monitor"
+path = "src/main.rs"
+
+[dependencies]
+nvml-wrapper = "0.13.0"
+ratatui = "0.30.2"
+sysinfo = "0.40.5"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+
+# 지구본 계산이 많아서 개발 빌드와 테스트도 최적화한다.
+[profile.dev]
+opt-level = 2

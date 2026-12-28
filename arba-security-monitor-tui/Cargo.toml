@@ -1,0 +1,46 @@
+[package]
+name = "arba-security-monitor-tui"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "새 포트, 처음 보는 연결, 새 시작 프로그램을 레이더에 보여주는 터미널 보안 모니터"
+
+[[bin]]
+name = "arba-secmon"
+path = "src/main.rs"
+
+[dependencies]
+maxminddb = { version = "0.34", features = ["mmap"] }
+ratatui = "0.30.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dependencies.windows]
+version = "0.62.2"
+features = [
+  "Win32_Foundation",
+  "Win32_Globalization",
+  "Win32_NetworkManagement_Dns",
+  "Win32_NetworkManagement_IpHelper",
+  "Win32_Networking_WinSock",
+  "Win32_Security",
+  "Win32_Security_Cryptography",
+  "Win32_Security_Cryptography_Catalog",
+  "Win32_Security_Cryptography_Sip",
+  "Win32_Security_WinTrust",
+  "Win32_Storage_FileSystem",
+  "Win32_System_Com",
+  "Win32_System_Diagnostics_ToolHelp",
+  "Win32_System_Environment",
+  "Win32_System_Ole",
+  "Win32_System_Registry",
+  "Win32_System_Services",
+  "Win32_System_TaskScheduler",
+  "Win32_System_Threading",
+  "Win32_System_Variant",
+]
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

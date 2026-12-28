@@ -1,0 +1,25 @@
+[package]
+name = "arba-launcher-tui"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "ARBA TUI 프로그램을 한 메뉴에서 골라 여는 터미널 런처"
+
+[[bin]]
+name = "arba-launcher"
+path = "src/main.rs"
+
+[dependencies]
+ratatui = "0.30.2"
+serde = { version = "1.0.229", features = ["derive"] }
+sysinfo = { version = "0.40.5", default-features = false, features = ["system"] }
+toml = "1.2.0"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+
+# 미리보기 그림 계산이 많아서 개발 빌드와 테스트도 최적화한다.
+[profile.dev]
+opt-level = 2

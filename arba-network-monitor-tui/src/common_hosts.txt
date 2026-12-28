@@ -1,0 +1,76 @@
+www.google.com google.com mtalk.google.com clients4.google.com clients6.google.com
+play.google.com apis.google.com accounts.google.com ogads-pa.clients6.google.com
+mail.google.com chat.google.com docs.google.com drive.google.com calendar.google.com
+meet.google.com photos.google.com maps.google.com translate.google.com news.google.com
+safebrowsing.googleapis.com update.googleapis.com optimizationguide-pa.googleapis.com
+content-autofill.googleapis.com fonts.googleapis.com fonts.gstatic.com www.gstatic.com
+ssl.gstatic.com www.googleapis.com oauth2.googleapis.com storage.googleapis.com
+generativelanguage.googleapis.com cloudcode-pa.googleapis.com gemini.google.com
+www.googletagmanager.com www.google-analytics.com googleads.g.doubleclick.net
+android.clients.google.com clientservices.googleapis.com chromoting-pa.googleapis.com
+remotedesktop-pa.googleapis.com remotedesktop.google.com instantmessaging-pa.googleapis.com
+www.youtube.com youtube.com i.ytimg.com youtubei.googleapis.com yt3.ggpht.com
+lh3.googleusercontent.com redirector.googlevideo.com jnn-pa.googleapis.com
+api.anthropic.com claude.ai www.anthropic.com console.anthropic.com platform.claude.com
+code.claude.com statsig.anthropic.com mcp-proxy.anthropic.com a-api.anthropic.com
+chatgpt.com openai.com api.openai.com auth.openai.com cdn.oaistatic.com ws.chatgpt.com
+ab.chatgpt.com files.oaiusercontent.com
+api.x.ai grok.com perplexity.ai api.mistral.ai huggingface.co cdn-lfs.huggingface.co
+cursor.com api2.cursor.sh ollama.com registry.ollama.ai
+github.com api.github.com alive.github.com collector.github.com codeload.github.com
+raw.githubusercontent.com objects.githubusercontent.com avatars.githubusercontent.com
+github.githubassets.com copilot-proxy.githubusercontent.com api.individual.githubcopilot.com
+gitlab.com bitbucket.org stackoverflow.com npmjs.com registry.npmjs.org pypi.org
+files.pythonhosted.org crates.io static.crates.io index.crates.io docs.rs static.rust-lang.org
+hub.docker.com registry-1.docker.io auth.docker.io production.cloudflare.docker.com
+cdn.jsdelivr.net unpkg.com cdnjs.cloudflare.com esm.sh
+marketplace.visualstudio.com update.code.visualstudio.com vscode.dev main.vscode-cdn.net
+discord.com gateway.discord.gg cdn.discordapp.com media.discordapp.net status.discord.com
+remote-auth-gateway.discord.gg updates.discord.com discordapp.com
+talk.kakao.com ticket-talk.kakao.com booking-loco.kakao.com katalk.kakao.com
+talk-pilsner.kakao.com katalk.kakaocdn.net www.kakao.com accounts.kakao.com
+auth.kakao.com kapi.kakao.com t1.kakaocdn.net t1.daumcdn.net www.daum.net mail.daum.net
+pop.daum.net imap.daum.net smtp.daum.net pop.kakao.com imap.kakao.com
+www.naver.com naver.com nid.naver.com mail.naver.com pop.naver.com imap.naver.com
+map.naver.com ssl.pstatic.net s.pstatic.net cafe.naver.com blog.naver.com
+pm.pstatic.net search.naver.com whale.naver.com
+www.coupang.com www.tistory.com www.dcinside.com www.fmkorea.com namu.wiki
+www.nate.com www.gmarket.co.kr toss.im www.tossinvest.com
+slack.com wss-primary.slack.com wss-backup.slack.com edgeapi.slack.com files.slack.com
+www.notion.so notion.so msgstore.www.notion.so app.notion.com api.notion.com
+linear.app www.figma.com figma.com zoom.us us04web.zoom.us
+teams.microsoft.com outlook.office365.com outlook.office.com outlook.live.com
+login.microsoftonline.com login.live.com graph.microsoft.com www.office.com
+www.microsoft.com learn.microsoft.com www.bing.com edge.microsoft.com
+client.wns.windows.com settings-win.data.microsoft.com v10.events.data.microsoft.com
+v20.events.data.microsoft.com watson.events.data.microsoft.com self.events.data.microsoft.com
+mobile.events.data.microsoft.com browser.events.data.msn.com
+ctldl.windowsupdate.com fe3.delivery.mp.microsoft.com slscr.update.microsoft.com
+download.windowsupdate.com dl.delivery.mp.microsoft.com tlu.dl.delivery.mp.microsoft.com
+wdcp.microsoft.com wdcpalt.microsoft.com winatp-gw-eus.microsoft.com
+smartscreen-prod.microsoft.com nav.smartscreen.microsoft.com checkappexec.microsoft.com
+msedge.api.cdp.microsoft.com config.edge.skype.com activity.windows.com
+substrate.office.com onedrive.live.com api.onedrive.com skydrive.wns.windows.com
+www.msftconnecttest.com dns.msftncsi.com time.windows.com assets.msn.com api.msn.com
+arc.msn.com ntp.msn.com licensing.mp.microsoft.com storeedgefd.dsx.mp.microsoft.com
+displaycatalog.mp.microsoft.com xbox.com
+www.apple.com icloud.com gateway.icloud.com push.apple.com
+login.tailscale.com controlplane.tailscale.com log.tailscale.com derp1.tailscale.com
+derp7.tailscale.com derp20.tailscale.com pkgs.tailscale.com
+region1.v2.argotunnel.com region2.v2.argotunnel.com api.cloudflare.com one.one.one.one
+dns.google dns.quad9.net cloudflare-dns.com chrome.cloudflare-dns.com
+store.steampowered.com api.steampowered.com steamcommunity.com cdn.cloudflare.steamstatic.com
+epicgames.com launcher-public-service-prod06.ol.epicgames.com battle.net
+www.nvidia.com gfe.nvidia.com services.gfe.nvidia.com events.gfe.nvidia.com
+open.spotify.com spclient.wg.spotify.com ap-gew4.spotify.com
+www.netflix.com api-global.netflix.com www.twitch.tv irc-ws.chat.twitch.tv
+x.com api.x.com twitter.com abs.twimg.com pbs.twimg.com
+www.facebook.com graph.facebook.com www.instagram.com i.instagram.com web.whatsapp.com
+edge-mqtt.facebook.com gateway.facebook.com www.meta.ai www.threads.net web.telegram.org
+www.reddit.com www.wikipedia.org ko.wikipedia.org upload.wikimedia.org news.ycombinator.com
+www.linkedin.com www.amazon.com s3.amazonaws.com sts.amazonaws.com console.aws.amazon.com
+www.adobe.com cc-api-data.adobe.io www.dropbox.com client.dropbox.com
+ocsp.digicert.com crl3.digicert.com ocsp.pki.goog o.pki.goog c.pki.goog r10.o.lencr.org
+sentry.io api.segment.io http-intake.logs.us5.datadoghq.com
+http-intake.logs.datadoghq.com browser-intake-us5-datadoghq.com api.statsig.com
+featureassets.org prodregistryv2.org events.statsigapi.net api.honeycomb.io

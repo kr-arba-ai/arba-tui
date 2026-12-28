@@ -1,0 +1,8 @@
+﻿target/
+data/
+memory/
+*.log
+/servers.toml
+/dist/
+CLAUDE.md
+AGENTS.md

@@ -1,0 +1,26 @@
+[package]
+name = "arba-disk-monitor-tui"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "폴더 용량을 행성계로 보여주는 터미널 디스크 모니터"
+
+[[bin]]
+name = "arba-diskmon"
+path = "src/main.rs"
+
+[dependencies]
+ratatui = "0.30.2"
+
+[dependencies.windows]
+version = "0.62.2"
+features = ["Win32_Foundation", "Win32_Storage_FileSystem"]
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+
+# 행성 계산이 많아서 개발 빌드와 테스트도 최적화한다.
+[profile.dev]
+opt-level = 2

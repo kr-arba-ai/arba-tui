@@ -1,0 +1,21 @@
+[package]
+name = "arba-git-monitor-tui"
+version = "0.1.0"
+edition = "2024"
+description = "저장소의 커밋과 변경을 자라나는 나무로 보여주는 터미널 Git 모니터"
+
+[[bin]]
+name = "arba-git-monitor"
+path = "src/main.rs"
+
+[dependencies]
+ratatui = "0.30.2"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+
+# 나무 계산이 많아서 개발 빌드와 테스트도 최적화한다.
+[profile.dev]
+opt-level = 2

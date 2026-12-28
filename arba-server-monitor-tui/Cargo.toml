@@ -1,0 +1,21 @@
+[package]
+name = "arba-server-monitor-tui"
+version = "0.1.0"
+edition = "2024"
+description = "서버 응답 시간과 장애를 심전도로 보여주는 터미널 모니터"
+
+[[bin]]
+name = "arba-server-monitor"
+path = "src/main.rs"
+
+[dependencies]
+chrono = { version = "0.4.46", default-features = false, features = ["clock"] }
+ratatui = "0.30.2"
+serde = { version = "1.0.230", features = ["derive"] }
+toml = "1.2.3"
+ureq = { version = "3.6.0", default-features = false, features = ["native-tls"] }
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

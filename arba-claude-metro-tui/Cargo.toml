@@ -1,0 +1,21 @@
+[package]
+name = "arba-claude-metro-tui"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Claude 세션을 지하철 열차로, 작업 단계를 역으로 보여주는 터미널 노선도"
+
+[[bin]]
+name = "arba-metro"
+path = "src/main.rs"
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+ratatui = "0.30.2"
+serde_json = "1"
+sysinfo = { version = "0.40.5", default-features = false, features = ["system"] }
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

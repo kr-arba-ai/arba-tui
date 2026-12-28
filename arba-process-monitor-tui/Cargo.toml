@@ -1,0 +1,31 @@
+[package]
+name = "arba-process-monitor-tui"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "프로세스가 물고기로 헤엄치는 터미널 프로세스 모니터"
+
+[[bin]]
+name = "arba-procmon"
+path = "src/main.rs"
+
+[dependencies]
+ratatui = "0.30.2"
+sysinfo = { version = "0.40.5", default-features = false, features = ["system"] }
+
+[dependencies.windows]
+version = "0.62.2"
+features = [
+  "Wdk_System_SystemInformation",
+  "Win32_Foundation",
+  "Win32_System_Threading",
+]
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+
+# 수족관 계산이 많아서 개발 빌드와 테스트도 최적화한다.
+[profile.dev]
+opt-level = 2
